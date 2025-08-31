@@ -1,10 +1,11 @@
 function ageVerification() {
-    const userField = document.getElementById("age").value;
+    const userField = document.getElementById("age");
+    const userYear = document.getElementById("age").value;
     const answer = document.querySelector("p");
     const year = new Date();
     let actualYear = year.getFullYear();
 
-    let userAge = actualYear - userField
+    let userAge = actualYear - userYear
 
     // if (userAge < 18 ? answer.innerText = "Você é menor de idade" : answer.innerText = "Você é maior de idade");
 
@@ -16,7 +17,7 @@ function ageVerification() {
         answer.innerText = `Você tem ${userAge} anos é idoso`;
     }
 
-    
+    userField.value = "";
 
     console.log(userAge);
 }
