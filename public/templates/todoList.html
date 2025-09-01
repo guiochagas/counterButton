@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>to-do list</title>
+    <link rel="stylesheet" href="/public/css/style.css">
+</head>
+<body>
+    <a href="/public/index.html"><button id="voltar-btn">Voltar</button></a>
+    <div id="toDoList">
+        <h1 id="toDoListTitle">To do list</h1>
+        <div id="toDoList__elements">
+            <input id="taskElement" type="text" placeholder="Digite sua tarefa" autocomplete="off">
+            <button onclick="addTask()">+</button>
+        </div>
+        <ul id="list">
+        </ul>
+    </div>
+</body>
+<script src="/public/js/toDoList.js"></script>
+</html>
+
+<!-- CHAT GPT CODE
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Lista de Tarefas</title>
+</head>
+<body>
+  <h1>To-Do List</h1>
+
+  <input id="taskInput" type="text" placeholder="Digite uma tarefa" />
+  <button id="addTaskBtn">Adicionar</button>
+
+  <ul id="taskList"></ul>
+
+  <script>
+    const input = document.getElementById("taskInput");
+    const addBtn = document.getElementById("addTaskBtn");
+    const taskList = document.getElementById("taskList");
+
+    addBtn.addEventListener("click", () => {
+      const task = input.value.trim();
+      if (task === "") return;
+
+      const li = document.createElement("li");
+      li.innerText = task;
+
+      const removeBtn = document.createElement("button");
+      removeBtn.innerText = "Remover";
+
+      removeBtn.addEventListener("click", () => {
+        li.remove();
+      });
+
+      li.appendChild(removeBtn);
+      taskList.appendChild(li);
+
+      input.value = "";
+    });
+  </script>
+</body>
+</html> -->
